@@ -5,6 +5,9 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Discorama</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
 
     <body>
         <h1>Discorama</h1>
@@ -19,9 +22,24 @@
             <h2>Michael Jackson</h2>
             <p>Michael Jackson foi um cantor, compositor e dançarino americano, conhecido como
                 "Rei do Pop".</p>
-                <video width="320" height="240" controls>
-                    <source src="https://youtu.be/QNJL6nfu__Q?si=wvh4HATZjEoAyh9i" type="video/mp4">
-                </video>
+                <iframe width="320" height="240" 
+                     src="https://youtu.be/QNJL6nfu__Q?si=mLPW1GbTAVUrqxoh" type="video/mp4">
+                </iframe>
+        </section>
+        <section>
+            <h2>Elvis Presley</h2>
+            <p>Elvis Presley foi um cantor e ator americano, conhecido como "O Rei do Rock and Roll".</p>
+            <iframe width="320" height="240" 
+                     src="https://youtu.be/MT3P7p-WNSY?si=163cn0hUWr2hoDrb" type="video/mp4">
+                </iframe>
+        </section>
+        <section>
+            <h2>Queen</h2>
+            <p>Queen foi uma banda britânica de rock, formada em 1970, conhecida por sua música eclética e apresentações teatrais.</p>
+            <iframe width="320" height="240" 
+                     src="https://youtu.be/85Kl1W5934c?si=5f8v1r3J9z4xjY1K" type="video/mp4">
+                </iframe>
         </section>
     </body>
+
 </html>
